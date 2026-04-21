@@ -1,0 +1,4 @@
+interface:
+  display_name: "Digital Twin Discussion"
+  short_description: "Review strategy and append discussion notes"
+  default_prompt: "Use $digital-twin-discussion to review the project strategy and append a structured discussion entry to the shared log."

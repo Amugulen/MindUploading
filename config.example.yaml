@@ -1,0 +1,21 @@
+# MemorySave example configuration
+host:
+  name: ""
+  timezone: "Asia/Shanghai"
+
+collector:
+  wechat:
+    enabled: false
+    schedule: "03:00"
+    db_path: ""
+    decrypt_key: ""
+    include_groups: true
+    exclude_chats: []
+
+storage:
+  type: "file"
+  data_dir: "./data"
+
+persona:
+  auto_analyze: true
+  memory_window: 1000
